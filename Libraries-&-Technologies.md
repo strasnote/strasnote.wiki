@@ -14,6 +14,7 @@
 ## Sync
 
 - WebDAV? - e.g. https://github.com/skazantsev/WebDavClient
+- FastRsyncNet - https://github.com/GrzegorzBlok/FastRsyncNet
 - Encryption at rest - libsodium for .NET
 
 ## Unit Testing
