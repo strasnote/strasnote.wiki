@@ -11,6 +11,11 @@
 - API versioning - https://www.hanselman.com/blog/aspnet-core-restful-web-api-versioning-made-easy & https://github.com/Microsoft/aspnet-api-versioning/wiki?WT.mc_id=-blog-scottha 
 - Model validation: Fluent Validation
 
+## Sync
+
+- WebDAV?
+- Encryption at rest - how to incorporate into sync protocol?
+
 ## Unit Testing
 
 - NSubstitute
