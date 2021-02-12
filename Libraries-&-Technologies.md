@@ -14,4 +14,6 @@
 ## Unit Testing
 
 - NSubstitute
-- Fluent Assertions
+- Fluent Assertions - xUnit?
+- F#?
+- Arrange / Act / Assert structure
