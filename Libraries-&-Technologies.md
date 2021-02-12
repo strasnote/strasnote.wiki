@@ -9,6 +9,7 @@
 - .NET 5 Web API (REST)
 - Swagger (OpenAPI) - https://devblogs.microsoft.com/aspnet/creating-discoverable-http-apis-with-asp-net-core-5-web-api/ 
 - API versioning - https://www.hanselman.com/blog/aspnet-core-restful-web-api-versioning-made-easy & https://github.com/Microsoft/aspnet-api-versioning/wiki?WT.mc_id=-blog-scottha 
+- Model validation: Fluent Validation
 
 ## Unit Testing
 
