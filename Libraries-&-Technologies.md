@@ -14,7 +14,7 @@
 ## Sync
 
 - WebDAV?
-- Encryption at rest - how to incorporate into sync protocol?
+- Encryption at rest - libsodium for .NET
 
 ## Unit Testing
 
