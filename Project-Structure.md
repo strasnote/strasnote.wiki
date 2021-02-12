@@ -1,0 +1,1 @@
+Structure of the VS solution. This should include all the projects and the intended use of that project.
