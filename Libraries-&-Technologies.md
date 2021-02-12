@@ -13,7 +13,7 @@
 
 ## Sync
 
-- WebDAV?
+- WebDAV? - e.g. https://github.com/skazantsev/WebDavClient
 - Encryption at rest - libsodium for .NET
 
 ## Unit Testing
