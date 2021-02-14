@@ -31,4 +31,4 @@ Structure of the VS solution. This should include all the projects and the inten
 
 ## Apps
 
-Other projects for native app implementations
+Other projects for native app implementations, which will need to include offline sync capabilities
