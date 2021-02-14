@@ -8,6 +8,7 @@ Structure of the VS solution. This should include all the projects and the inten
 
 - login via `Authentication`
 - for creating / managing users, performing maintenance, etc
+- usage stats / performance counters and measures
 
 ## Notes API: Abstractions
 
