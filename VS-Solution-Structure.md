@@ -1,7 +1,7 @@
 ## Strasnote
 ### Strasnote.Api
 ### Strasnote.Data
+### Strasnote.Data.Entities
 ### Strasnote.Dto
-### Strasnote.Entities
 ### Strasnote.Services
 ### Strasnote.Tests
