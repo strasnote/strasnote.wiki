@@ -2,4 +2,4 @@
 * 10/02/21 - we were talking about notes solutions and how some have tags (very useful) and some don't (why?!), and how we aren't particularly comfortable storing all our notes with some other company. We're both software developers... why not make our own? We want something open, self hostable, and without a proprietary storage format, i.e. notes should be stored as Markdown, or at least exportable to Markdown. We both came up with the same codename, at the same time - **cbnote**.
 * 10/02/21 - we probably should have been working, but ended up making the GitHub organisation and repo.
 * 19/02/21 - dinonote? Dino is terrible/enormous in Greek. Dinosaur is an in joke back from when we were working together!
-* 24/02/21 - we now have a product name, and a domain - strasnote.com and strasnote.co.uk. Stras is Croatian for terrible. Yes, we are creating 'terrible note'.
+* 24/02/21 - we now have a product name - **strasnote**! And some domains - strasnote.com and strasnote.co.uk. Stras is Croatian for terrible. Yes, we are creating 'terrible note'.
