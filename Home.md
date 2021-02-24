@@ -1,1 +1,1 @@
-Welcome to the cbnote wiki!
+Welcome to the strasnote wiki!
