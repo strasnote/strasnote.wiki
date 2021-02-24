@@ -12,6 +12,5 @@
   * Strasnote.Notes.Api.Dto.csproj
   * Strasnote.Notes.Data.csproj
   * Strasnote.Notes.Services.csproj
-  * Strasnote.Services.csproj
   * Strasnote.Tests.csproj
   * Strasnote.Web.Cdn.csproj
