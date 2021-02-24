@@ -1,14 +1,13 @@
-```
-├── Strasnote.sln
-│   ├── Strasnote.Notes.Api.csproj
-│   └── Strasnote.Notes.Api.Dto.csproj
-│   └── Strasnote.Notes.Data.csproj
-│   └── Strasnote.Auth.Api.csproj
-│   └── Strasnote.Auth.Api.Dto.csproj
-│   └── Strasnote.Auth.Data.csproj
-│   └── Strasnote.Data.MySql.csproj
-│   └── Strasnote.Data.Entities.csproj
-│   └── Strasnote.Data.Filesystem.csproj
-│   └── Strasnote.Services.csproj
-│   └── Strasnote.Tests.csproj
-```
+## Project Tree
+* Strasnote.Auth.Api.csproj
+* Strasnote.Auth.Api.Dto.csproj
+* Strasnote.Auth.Data.csproj
+* Strasnote.Data.Entities.csproj
+* Strasnote.Data.Filesystem.csproj
+* Strasnote.Data.MySql.csproj
+* Strasnote.Notes.Api.csproj
+* Strasnote.Notes.Api.Dto.csproj
+* Strasnote.Notes.Data.csproj
+* Strasnote.Services.csproj
+* Strasnote.Tests.csproj
+* Strasnote.Web.Cdn.csproj
