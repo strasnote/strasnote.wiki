@@ -22,4 +22,3 @@
 - NSubstitute
 - Fluent Assertions - xUnit?
 - F#?
-- Arrange / Act / Assert structure
