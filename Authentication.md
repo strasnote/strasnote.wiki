@@ -14,3 +14,7 @@ The client will need to implement the idea of access tokens and refresh tokens.
 **Access token** - shorted live, ~5 minutes.  Whenever this expires, the client should request another token from the API using their refresh token.  The refresh token will be looked up in the database to ensure it is valid and a new refresh token and access token will be issued, effectively resetting any 'session' timeouts.
 
 **Refresh Token** - longer lived, ~60+ minutes. This is effectively the session time. If a new refresh token is not requested within this time, it will expire. Whenever this token expires, it normally means the user has been idle or closed their browser for longer than the lifetime, therefore they will be logged out.
+
+### API Endpoints
+* POST /token { email, password } - check the username and password, create refresh token, clean up old refresh tokens, store new refresh token, issue to client.
+* GET /token/refresh { refresh token, access token } - JwtSecurityTokenHandler.ValidateToken is used to validate the token the client sent. If that's fine, then we can generate the new tokens, remove the old refresh token from the database, store the new one, and issue to client.
