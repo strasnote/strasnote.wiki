@@ -6,7 +6,7 @@ This package makes issuing a JWT token easy: https://www.nuget.org/packages/Syst
 
 * SignInManager.CheckPasswordSignInAsync - this takes the user and password
 * Check the result, make sure they are not locked out, etc.
-* Generate the refresh token, add the roles to the claims, store the refresh token (in the database?)
+* Generate the refresh token, add the roles to the claims, store the refresh token in the database
 * Issue token
 
 The client will need to implement the idea of access tokens and refresh tokens.
