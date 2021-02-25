@@ -15,4 +15,3 @@
   * Strasnote.Notes.Data.MySql.csproj
   * Strasnote.Notes.Services.csproj
   * Strasnote.Tests.csproj
-  * Strasnote.Web.Cdn.csproj
