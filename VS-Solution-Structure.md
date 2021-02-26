@@ -25,3 +25,10 @@
     * Tests.Strasnote.Encryption.csproj
     * Tests.Strasnote.Notes.csproj
     * Directory.Build.props
+  * Solution Items
+    * .editorconfig
+    * .gitignore
+    * Directory.Build.props
+    * LICENSE
+    * README.md
+    * Version
