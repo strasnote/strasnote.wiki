@@ -2,7 +2,6 @@
 * Strasnote.Core.sln
   * Auth
     * Strasnote.Auth.Api.csproj
-    * Strasnote.Auth.Api.Dto.csproj <- necessary?
     * Strasnote.Auth.Data.csproj
     * Strasnote.Auth.Data.Entities.csproj
     * Strasnote.Auth.Data.MySql.csproj
@@ -13,7 +12,6 @@
     * Directory.Build.props
   * Notes
     * Strasnote.Notes.Api.csproj
-    * Strasnote.Notes.Api.Dto.csproj <- necessary?
     * Strasnote.Notes.Data.csproj
     * Strasnote.Notes.Data.Entities.csproj
     * Strasnote.Notes.Data.FileSystem.csproj
