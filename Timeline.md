@@ -2,3 +2,4 @@
 * 10/02/21 - we probably should have been working, but ended up making the GitHub organisation and repo.
 * 19/02/21 - dinonote? Dino is terrible/enormous in Greek. Dinosaur is an in joke back from when we were working together!
 * 24/02/21 - we now have a product name - **strasnote**! And some domains - strasnote.com and strasnote.co.uk. Stras is Croatian for terrible. Yes, we are creating 'terrible note'.
+* 27/02/21 - first core project check-in!
