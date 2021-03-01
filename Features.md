@@ -10,3 +10,4 @@
 * Mid-note tagging - this is ultimately just a different UI for adding tags, but would allow the user to add a tag mid-sentence.
 * Email note - note would appear in inbox
 * Set particular section/category/notebook as the default/inbox
+* "IntelliSense" - e.g. if the user types hash, show a dropdown of tags
