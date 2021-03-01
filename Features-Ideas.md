@@ -11,3 +11,4 @@
 * Email note - note would appear in inbox
 * Set particular section/category/notebook as the default/inbox
 * "IntelliSense" - e.g. if the user types #, show a dropdown of tags
+* Emergency access (give nominated person access to all notes if requested & user does not respond with 'no' in x days)
