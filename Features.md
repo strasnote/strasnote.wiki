@@ -8,3 +8,5 @@
 * Note templates - assign a template to a section (or even a tag?!), or use the template at a click of a button to pre-fill some data
   * Expanding on this, could we have a snippets system? Like Visual Studio, we would allow the user to define a template with some tags inside which can be tabbed to after they insert the snippet
 * Mid-note tagging - this is ultimately just a different UI for adding tags, but would allow the user to add a tag mid-sentence.
+* Email note - note would appear in inbox
+* Set particular section/category/notebook as the default/inbox
