@@ -16,3 +16,4 @@
 * Kanban style folder view: specify a folder to show in Kansan-style, where subfolders are Kanban boards, and notes in subfolders are cards on the boards, which can be dragged between boards
 * Recycle bin
 * Archive
+* Favourites
