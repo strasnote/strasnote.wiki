@@ -17,3 +17,4 @@
 * Recycle bin
 * Archive
 * Favourites
+* Attachments
