@@ -14,3 +14,5 @@
 * Emergency access (give nominated person access to all notes if requested & user does not respond with 'no' in x days)
 * Shortcuts - CTRL+S (force save, although saving should eventually be almost real time), CTRL+ENTER - save & close, etc.
 * Kanban style folder view: specify a folder to show in Kansan-style, where subfolders are Kanban boards, and notes in subfolders are cards on the boards, which can be dragged between boards
+* Recycle bin
+* Archive
