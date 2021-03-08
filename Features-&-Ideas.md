@@ -18,3 +18,5 @@
 * Archive
 * Favourites
 * Attachments
+* Client side decryption as an option
+* Provide your own private key for client side decryption 
