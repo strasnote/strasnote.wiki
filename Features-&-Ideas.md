@@ -20,3 +20,4 @@
 * Attachments
 * Client side decryption as an option
 * Provide your own private key for client side decryption 
+* Drafts folder for incoming (offline) drafts from mobile device - Drafts/phone, Drafts/ipad, etc - not writeable by any device other than that one, but easy to import into main folders
