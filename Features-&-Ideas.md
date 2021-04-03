@@ -15,10 +15,11 @@
 * Shortcuts - CTRL+S (force save, although saving should eventually be almost real time), CTRL+ENTER - save & close, etc.
 * Kanban style folder view: specify a folder to show in Kansan-style, where subfolders are Kanban boards, and notes in subfolders are cards on the boards, which can be dragged between boards
 * Recycle bin
-* Archive
+* Archive or 'Unfiled Notes' / 'All Notes' along with auto search folders for tags / tag combinations etc
 * Favourites
 * Attachments
 * Client side decryption as an option
 * Provide your own private key for client side decryption 
 * Drafts folder for incoming (offline) drafts from mobile device - Drafts/phone, Drafts/ipad, etc - not writeable by any device other than that one, but easy to import into main folders
 * Polly resilience - retry etc. 
+* Note sharing read / write permissions
