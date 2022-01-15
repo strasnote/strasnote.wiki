@@ -1,0 +1,2 @@
+## Technologies
+- Blazor? Something else?
