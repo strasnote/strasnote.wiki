@@ -24,3 +24,7 @@
 * Drafts folder for incoming (offline) drafts from mobile device - Drafts/phone, Drafts/ipad, etc - not writeable by any device other than that one, but easy to import into main folders
 * Polly resilience - retry etc. 
 * Quick actions/Command Palette - I'm thinking maybe a combination of CTRL+Q & CTRL+T in Visual Studio, the shortcut would open a search dialog in the centre of the screen where you can quickly search for notes, or perform an action such as creating a note
+
+## Other
+
+* Bad UI design list easter egg. Show a random gif or screenshot every time, or a list of them.
